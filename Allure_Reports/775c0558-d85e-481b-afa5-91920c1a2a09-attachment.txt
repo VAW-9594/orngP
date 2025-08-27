@@ -1,0 +1,16 @@
+[33mWARNING [0m selenium.webdriver.common.selenium_manager:selenium_manager.py:137 The chromedriver version (137.0.7151.68) detected in PATH at C:\Users\91959\AppData\Local\Programs\Python\Python313\chromedriver.exe might not be compatible with the detected chrome version (138.0.7204.100); currently, chromedriver 138.0.7204.94 is recommended for chrome 138.*, so it is advised to delete the driver in PATH and retry
+[32mINFO    [0m Test_OrangeHRM_Add_Employee_004:test_OrangeHRM_Add_Employee_004.py:24 test_OrangeHRM_Add_Employee_004 is started
+[32mINFO    [0m Test_OrangeHRM_Add_Employee_004:test_OrangeHRM_Add_Employee_004.py:27 Opening url https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+[32mINFO    [0m Test_OrangeHRM_Add_Employee_004:test_OrangeHRM_Add_Employee_004.py:28 Entering username
+[32mINFO    [0m Test_OrangeHRM_Add_Employee_004:test_OrangeHRM_Add_Employee_004.py:30 Entering password
+[32mINFO    [0m Test_OrangeHRM_Add_Employee_004:test_OrangeHRM_Add_Employee_004.py:32 Clicking login button
+[32mINFO    [0m Test_OrangeHRM_Add_Employee_004:test_OrangeHRM_Add_Employee_004.py:34 Clicking PIM button
+[32mINFO    [0m Test_OrangeHRM_Add_Employee_004:test_OrangeHRM_Add_Employee_004.py:36 Clicking Add button
+[32mINFO    [0m Test_OrangeHRM_Add_Employee_004:test_OrangeHRM_Add_Employee_004.py:38 Entering first name
+[32mINFO    [0m Test_OrangeHRM_Add_Employee_004:test_OrangeHRM_Add_Employee_004.py:40 Entering middle name
+[32mINFO    [0m Test_OrangeHRM_Add_Employee_004:test_OrangeHRM_Add_Employee_004.py:42 Entering last name
+[32mINFO    [0m Test_OrangeHRM_Add_Employee_004:test_OrangeHRM_Add_Employee_004.py:44 Clicking image upload button
+[32mINFO    [0m Test_OrangeHRM_Add_Employee_004:test_OrangeHRM_Add_Employee_004.py:47 Clicking save button
+[32mINFO    [0m Test_OrangeHRM_Add_Employee_004:test_OrangeHRM_Add_Employee_004.py:49 Verifying success message
+[32mINFO    [0m Test_OrangeHRM_Add_Employee_004:test_OrangeHRM_Add_Employee_004.py:52 Employee added successfully
+[32mINFO    [0m Test_OrangeHRM_Add_Employee_004:test_OrangeHRM_Add_Employee_004.py:60 test_OrangeHRM_Add_Employee_005 is completed
